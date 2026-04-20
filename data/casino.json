@@ -8,95 +8,234 @@
       "name": "Bet365 Casino",
       "type": "casino",
       "slug": "bet365",
-      "logo": "bet365.png",
+      "logo": "bet365.webp",
       "rating": 4.8,
       "bonus": "100% up to $100",
       "description": "Bet365 is one of the world's leading online gambling companies. The Group provides sports betting, casino, poker, games and bingo products.",
-      "features": ["Live Casino", "Mobile App", "24/7 Support", "Fast Withdrawals", "Loyalty Program"],
+      "features": [
+        "Live Casino",
+        "Mobile App",
+        "24/7 Support",
+        "Fast Withdrawals",
+        "Loyalty Program"
+      ],
       "affiliate_link": "https://tablrr.app",
       "terms_link": "https://docs.tablrr.app",
-      "payment_methods": ["amazon", "american-express", "apple-pay", "bank-transfer", "bitcoin", "direct-debit"],
+      "payment_methods": [
+        "amazon",
+        "american-express",
+        "apple-pay",
+        "bank-transfer",
+        "bitcoin",
+        "direct-debit"
+      ],
       "supported_currencies": ["GBP", "EUR", "USD", "CAD", "AUD"],
       "restricted_countries": ["US"],
-      "software_providers": ["playn-go", "realtime-gaming", "yggdrasil-gaming", "microgaming", "netent"],
-      "games": ["slots", "poker", "roulette", "craps", "blackjack", "baccarat", "bingo"]
+      "software_providers": [
+        "playn-go",
+        "realtime-gaming",
+        "yggdrasil-gaming",
+        "microgaming",
+        "netent"
+      ],
+      "games": [
+        "slots",
+        "poker",
+        "roulette",
+        "craps",
+        "blackjack",
+        "baccarat",
+        "bingo"
+      ]
     },
     {
       "name": "888 Casino",
       "type": "casino",
       "slug": "888-casino",
-      "logo": "https://demos.dinomatic.com/ottawa/wp-content/uploads/2020/03/888-casino.png",
+      "logo": "888-casino.webp",
       "rating": 4.5,
       "bonus": "100% up to $1,000",
       "description": "888 Casino is one of the oldest and most trusted online casinos. Established in 1997, it offers a wide selection of games including slots, table games, and live dealer games.",
-      "features": ["No Deposit Bonus", "Mobile Compatible", "Live Casino", "Jackpot Slots", "VIP Club"],
+      "features": [
+        "No Deposit Bonus",
+        "Mobile Compatible",
+        "Live Casino",
+        "Jackpot Slots",
+        "VIP Club"
+      ],
       "affiliate_link": "https://tablrr.app",
       "terms_link": "https://docs.tablrr.app",
-      "payment_methods": ["american-express", "bank-transfer", "bitcoin", "visa", "skrill", "mastercard", "paypal", "neteller"],
+      "payment_methods": [
+        "american-express",
+        "bank-transfer",
+        "bitcoin",
+        "visa",
+        "skrill",
+        "mastercard",
+        "paypal",
+        "neteller"
+      ],
       "supported_currencies": ["GBP", "EUR", "USD"],
-      "software_providers": ["1x2-gaming", "xin-gaming", "yggdrasil-gaming", "netent", "isoftbet", "playn-go", "realtime-gaming"],
+      "software_providers": [
+        "1x2-gaming",
+        "xin-gaming",
+        "yggdrasil-gaming",
+        "netent",
+        "isoftbet",
+        "playn-go",
+        "realtime-gaming"
+      ],
       "games": ["slots", "roulette", "blackjack", "poker", "bingo"]
     },
     {
-      "name": "LeoVegas",
+      "name": "LeoVegas Casino",
       "type": "casino",
-      "slug": "leovegas",
-      "logo": "leo-vegas.png",
+      "slug": "leo-vegas",
+      "logo": "leo-vegas.webp",
       "rating": 4.7,
       "bonus": "€60 + 50 free spins",
       "description": "LeoVegas is an award-winning mobile casino with a huge selection of games. Known as the King of Mobile Casino, it offers an exceptional mobile gaming experience.",
-      "features": ["Award-winning Mobile App", "Live Casino", "Fast Payouts", "Free Spins", "Jackpots"],
+      "features": [
+        "Award-winning Mobile App",
+        "Live Casino",
+        "Fast Payouts",
+        "Free Spins",
+        "Jackpots"
+      ],
       "affiliate_link": "https://tablrr.app",
       "terms_link": "https://docs.tablrr.app",
-      "payment_methods": ["american-express", "bank-transfer", "bitcoin", "visa", "skrill", "mastercard", "paypal"],
+      "payment_methods": [
+        "american-express",
+        "bank-transfer",
+        "bitcoin",
+        "visa",
+        "skrill",
+        "mastercard",
+        "paypal"
+      ],
       "supported_currencies": ["EUR", "GBP", "SEK", "NOK", "CAD"],
-      "software_providers": ["1x2-gaming", "netent", "playn-go", "yggdrasil-gaming"],
-      "games": ["slots", "poker", "video-poker", "craps", "baccarat", "blackjack"]
+      "software_providers": [
+        "1x2-gaming",
+        "netent",
+        "playn-go",
+        "yggdrasil-gaming"
+      ],
+      "games": [
+        "slots",
+        "poker",
+        "video-poker",
+        "craps",
+        "baccarat",
+        "blackjack"
+      ]
     },
     {
       "name": "Casumo Casino",
       "type": "casino",
       "slug": "casumo",
-      "logo": "https://demos.dinomatic.com/ottawa/wp-content/uploads/2020/03/casumo-casino.png",
+      "logo": "casumo.webp",
       "rating": 4.4,
       "bonus": "£/$/€ 100 + 60 Free Spins",
       "description": "Casumo is a unique and innovative online casino with a gamification approach to online gaming. Players can earn trophies, level up, and unlock special rewards.",
-      "features": ["Gamification", "Mobile App", "Live Casino", "No Wagering Bonuses", "Adventure System"],
+      "features": [
+        "Gamification",
+        "Mobile App",
+        "Live Casino",
+        "No Wagering Bonuses",
+        "Adventure System"
+      ],
       "affiliate_link": "https://tablrr.app",
       "terms_link": "https://docs.tablrr.app",
-      "payment_methods": ["american-express", "visa", "mastercard", "bank-transfer", "bitcoin", "skrill", "yandex-pay", "apple-pay", "cash-app", "epay", "mi-finity", "direct-debit"],
+      "payment_methods": [
+        "american-express",
+        "visa",
+        "mastercard",
+        "bank-transfer",
+        "bitcoin",
+        "skrill",
+        "yandex-pay",
+        "apple-pay",
+        "cash-app",
+        "epay",
+        "mi-finity",
+        "direct-debit"
+      ],
       "supported_currencies": ["EUR", "GBP", "SEK", "NOK", "DKK"],
-      "software_providers": ["1x2-gaming", "netent", "playn-go", "yggdrasil-gaming"],
+      "software_providers": [
+        "1x2-gaming",
+        "netent",
+        "playn-go",
+        "yggdrasil-gaming"
+      ],
       "games": ["slots", "roulette", "blackjack", "baccarat"]
     },
     {
       "name": "PlayOJO Casino",
       "type": "casino",
       "slug": "playojo",
-      "logo": "playojo.png",
+      "logo": "playojo.webp",
       "rating": 4.6,
       "bonus": "€80 + 20 free spins",
       "description": "PlayOJO is the fair online casino that offers no wagering requirements on all bonuses and promotions. What you win is yours to keep!",
-      "features": ["No Wagering Requirements", "Free Spins", "OJO Wheel", "Kicker", "Cashback"],
+      "features": [
+        "No Wagering Requirements",
+        "Free Spins",
+        "OJO Wheel",
+        "Kicker",
+        "Cashback"
+      ],
       "affiliate_link": "https://tablrr.app",
       "terms_link": "https://docs.tablrr.app",
-      "payment_methods": ["american-express", "bank-transfer", "bitcoin", "visa", "skrill", "mastercard", "paypal"],
+      "payment_methods": [
+        "american-express",
+        "bank-transfer",
+        "bitcoin",
+        "visa",
+        "skrill",
+        "mastercard",
+        "paypal"
+      ],
       "supported_currencies": ["GBP", "EUR", "CAD", "NZD", "SEK"],
-      "software_providers": ["netent", "playn-go", "microgaming", "playtech", "betsoft-gaming"],
+      "software_providers": [
+        "netent",
+        "playn-go",
+        "microgaming",
+        "playtech",
+        "betsoft-gaming"
+      ],
       "games": ["slots", "craps", "roulette", "blackjack", "poker"]
     },
     {
       "name": "Slots Magic Casino",
       "type": "casino",
       "slug": "slots-magic",
-      "logo": "slots-magic.jpg",
+      "logo": "slots-magic.webp",
       "rating": 4.5,
       "bonus": "£/$/€ 200 + 10 Free Spins",
       "description": "Slots Magic Casino offers a magical online gaming experience with hundreds of slots, table games, and live casino games. Established in 2008, it holds a UK license.",
-      "features": ["Hundreds of Slots", "Live Casino", "Mobile Optimised", "Fast Withdrawals", "24/7 Support"],
+      "features": [
+        "Hundreds of Slots",
+        "Live Casino",
+        "Mobile Optimised",
+        "Fast Withdrawals",
+        "24/7 Support"
+      ],
       "affiliate_link": "https://tablrr.app",
       "terms_link": "https://docs.tablrr.app",
-      "payment_methods": ["american-express", "visa", "mastercard", "bank-transfer", "bitcoin", "skrill", "apple-pay", "zimpler", "astropay", "boku", "sofort", "cash-app"],
+      "payment_methods": [
+        "american-express",
+        "visa",
+        "mastercard",
+        "bank-transfer",
+        "bitcoin",
+        "skrill",
+        "apple-pay",
+        "zimpler",
+        "astropay",
+        "boku",
+        "sofort",
+        "cash-app"
+      ],
       "supported_currencies": ["GBP", "EUR", "USD"],
       "software_providers": ["playn-go"],
       "games": ["slots", "craps", "roulette", "poker"]
@@ -105,49 +244,68 @@
       "name": "Guts Casino",
       "type": "casino",
       "slug": "guts",
-      "logo": "guts-casino.png",
+      "logo": "guts.webp",
       "rating": 5.0,
       "bonus": "£/$/€ 200 + 10 Free Spins",
       "description": "Guts Casino is a top-rated online casino established in 2002 with a US license. It offers a wide variety of games including slots, roulette, baccarat, bingo, poker, blackjack, and video poker.",
-      "features": ["Wide Game Selection", "Live Casino", "Mobile App", "Fast Payouts", "Loyalty Rewards"],
+      "features": [
+        "Wide Game Selection",
+        "Live Casino",
+        "Mobile App",
+        "Fast Payouts",
+        "Loyalty Rewards"
+      ],
       "affiliate_link": "https://tablrr.app",
       "terms_link": "https://docs.tablrr.app",
-      "payment_methods": ["american-express", "visa", "mastercard", "bank-transfer", "bitcoin", "skrill"],
+      "payment_methods": [
+        "american-express",
+        "visa",
+        "mastercard",
+        "bank-transfer",
+        "bitcoin",
+        "skrill"
+      ],
       "supported_currencies": ["USD", "EUR", "GBP"],
       "software_providers": [],
-      "games": ["slots", "roulette", "craps", "baccarat", "bingo", "poker", "blackjack", "video-poker"]
+      "games": [
+        "slots",
+        "roulette",
+        "craps",
+        "baccarat",
+        "bingo",
+        "poker",
+        "blackjack",
+        "video-poker"
+      ]
     },
     {
       "name": "SpinIT Casino",
       "type": "casino",
-      "slug": "spinit-casino",
-      "logo": "spinit.png",
+      "slug": "spinit",
+      "logo": "spinit.webp",
       "rating": 5.0,
       "bonus": "£/$/€ 200 + 10 Free Spins",
       "description": "SpinIT Casino is a highly rated online casino offering a great selection of slots, roulette, baccarat, and blackjack. Powered by NetEnt games with generous welcome bonuses.",
-      "features": ["NetEnt Games", "Live Casino", "Mobile Optimised", "Free Spins", "Welcome Bonus"],
+      "features": [
+        "NetEnt Games",
+        "Live Casino",
+        "Mobile Optimised",
+        "Free Spins",
+        "Welcome Bonus"
+      ],
       "affiliate_link": "https://tablrr.app",
       "terms_link": "https://docs.tablrr.app",
-      "payment_methods": ["american-express", "visa", "mastercard", "bank-transfer", "bitcoin", "skrill"],
+      "payment_methods": [
+        "american-express",
+        "visa",
+        "mastercard",
+        "bank-transfer",
+        "bitcoin",
+        "skrill"
+      ],
       "supported_currencies": ["EUR", "GBP", "USD"],
       "software_providers": ["netent"],
       "games": ["slots", "roulette", "baccarat", "blackjack"]
-    },
-    {
-      "name": "32 Red Casino",
-      "type": "casino",
-      "slug": "32-red",
-      "logo": "32-red.png",
-      "rating": 4.0,
-      "bonus": "150% up to £150 + 50 Free Spins",
-      "description": "32 Red Casino is a trusted online casino offering a great range of slots, blackjack, baccarat, roulette, and poker. Known for its generous welcome bonus and reliable payouts.",
-      "features": ["Welcome Bonus", "Free Spins", "Live Casino", "Mobile Compatible", "Loyalty Programme"],
-      "affiliate_link": "https://tablrr.app",
-      "terms_link": "https://docs.tablrr.app",
-      "payment_methods": ["bank-transfer", "bitcoin", "visa", "mastercard", "american-express", "neteller", "paypal", "skrill", "cryptocurrencies"],
-      "supported_currencies": ["GBP", "EUR", "USD"],
-      "software_providers": ["netent", "realtime-gaming", "playn-go", "eagaming"],
-      "games": ["slots", "blackjack", "baccarat", "roulette", "poker"]
     }
   ]
 }

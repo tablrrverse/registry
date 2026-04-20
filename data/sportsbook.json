@@ -1,0 +1,260 @@
+{
+  "schema": {
+    "custom_fields": [],
+    "custom_relationships": []
+  },
+  "operators": [
+    {
+      "name": "32Red",
+      "type": "sportsbook",
+      "slug": "32red",
+      "logo": "32red.webp",
+      "rating": 4.5,
+      "bonus": "50% Sign-up Bonus Up To $600",
+      "description": "32Red is a well-established sportsbook and casino with a strong reputation, licensed in Gibraltar. Offering sports betting, casino, live casino, and poker with fast payouts and a mobile-friendly platform.",
+      "features": [
+        "Popular",
+        "Fast Payouts",
+        "Mobile Friendly",
+        "Good Reputation"
+      ],
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app",
+      "payment_methods": [
+        "bank-wire",
+        "paypal",
+        "visa",
+        "mastercard",
+        "american-express",
+        "bitcoin",
+        "p2p",
+        "checks"
+      ],
+      "restricted_countries": [
+        "US",
+        "GB",
+        "CA",
+        "AU",
+        "NZ",
+        "ZA",
+        "IN",
+        "SG",
+        "TH"
+      ]
+    },
+    {
+      "name": "UniBet",
+      "type": "sportsbook",
+      "slug": "unibet",
+      "logo": "unibet.webp",
+      "rating": 4.5,
+      "bonus": "50% Up To $600",
+      "description": "UniBet is a globally recognised sportsbook licensed in Gibraltar, offering sports betting, casino, live casino, poker, bingo, and lottery. Fast payouts and mobile-friendly with a wide range of payment options.",
+      "features": ["New", "Fast Payouts", "Mobile Friendly"],
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app",
+      "payment_methods": [
+        "bank-wire",
+        "visa",
+        "mastercard",
+        "bitcoin",
+        "p2p",
+        "checks",
+        "paypal"
+      ],
+      "restricted_countries": [
+        "AD",
+        "BG",
+        "BW",
+        "CU",
+        "CY",
+        "DE",
+        "RO",
+        "PL",
+        "CA",
+        "NZ",
+        "ID"
+      ]
+    },
+    {
+      "name": "MobileBet",
+      "type": "sportsbook",
+      "slug": "mobilebet",
+      "logo": "mobilebet.webp",
+      "rating": 4.5,
+      "bonus": "100% Up To $1,000",
+      "description": "MobileBet is a mobile-first sportsbook licensed in Malta, offering sports betting, casino, and live casino. Popular for its fast payouts and excellent mobile experience.",
+      "features": [
+        "Popular",
+        "Fast Payouts",
+        "Mobile Friendly",
+        "Good Reputation"
+      ],
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app",
+      "payment_methods": [
+        "bank-wire",
+        "bitcoin",
+        "credit-cards",
+        "p2p",
+        "paypal"
+      ],
+      "restricted_countries": [
+        "AD",
+        "FR",
+        "US",
+        "GB",
+        "CA",
+        "AU",
+        "DE",
+        "ES",
+        "IT",
+        "DZ",
+        "VN",
+        "IN",
+        "CO"
+      ]
+    },
+    {
+      "name": "RedBet",
+      "type": "sportsbook",
+      "slug": "redbet",
+      "logo": "redbet.webp",
+      "rating": 4.5,
+      "bonus": "50% Up To $600",
+      "description": "RedBet is a Malta-licensed sportsbook offering sports betting, casino, live casino, and poker. Known for fast payouts and a user-friendly mobile platform.",
+      "features": ["New", "Fast Payouts", "Mobile Friendly"],
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app",
+      "payment_methods": [
+        "bank-wire",
+        "visa",
+        "mastercard",
+        "bitcoin",
+        "p2p",
+        "checks",
+        "paypal"
+      ],
+      "restricted_countries": ["GB", "US", "CA", "AU", "NZ", "ZA", "IN"]
+    },
+    {
+      "name": "Jetbull",
+      "type": "sportsbook",
+      "slug": "jetbull",
+      "logo": "jetbull.webp",
+      "rating": 4.2,
+      "bonus": "100% Up To $1,000",
+      "description": "Jetbull is a Malta-licensed sportsbook and casino catering primarily to Latin American markets. Offers sports betting, casino, live casino, poker, and lottery.",
+      "features": ["New", "Popular", "Mobile Friendly", "Good Reputation"],
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app",
+      "payment_methods": [
+        "bank-wire",
+        "visa",
+        "mastercard",
+        "american-express",
+        "bitcoin",
+        "p2p",
+        "checks"
+      ],
+      "restricted_countries": [
+        "ES",
+        "CO",
+        "PE",
+        "VE",
+        "CL",
+        "AR",
+        "PY",
+        "UY",
+        "GT",
+        "PA",
+        "EC",
+        "BO"
+      ]
+    },
+    {
+      "name": "Novibet",
+      "type": "sportsbook",
+      "slug": "novibet",
+      "logo": "novibet.webp",
+      "rating": 4.5,
+      "bonus": "100% Up To $250",
+      "description": "Novibet is a UK-licensed sportsbook popular in Eastern European markets. Offers sports betting, casino, and live casino with a mobile-friendly platform and good reputation.",
+      "features": ["Popular", "Mobile Friendly", "Good Reputation"],
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app",
+      "payment_methods": [
+        "bank-wire",
+        "visa",
+        "mastercard",
+        "bitcoin",
+        "p2p",
+        "paypal",
+        "neteller"
+      ],
+      "restricted_countries": ["RU", "BY", "UA", "KZ", "UZ", "TJ", "TM", "KG"]
+    },
+    {
+      "name": "Bet365",
+      "type": "sportsbook",
+      "slug": "bet365",
+      "logo": "bet365.webp",
+      "rating": 4.5,
+      "bonus": "100% Up To $1,000",
+      "description": "Bet365 is one of the world's most popular sportsbooks, licensed in Curacao. Offers sports betting, casino, live casino, and poker across a wide range of European markets.",
+      "features": ["Popular"],
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app",
+      "payment_methods": [
+        "bank-wire",
+        "visa",
+        "mastercard",
+        "american-express",
+        "bitcoin",
+        "p2p",
+        "checks"
+      ],
+      "restricted_countries": [
+        "ES",
+        "FR",
+        "DE",
+        "NL",
+        "BE",
+        "DK",
+        "PL",
+        "IT",
+        "GR",
+        "AT",
+        "SI",
+        "HR"
+      ]
+    },
+    {
+      "name": "MyBookie",
+      "type": "sportsbook",
+      "slug": "mybookie",
+      "logo": "mybookie.webp",
+      "rating": 4.5,
+      "bonus": "100% Up To $1,000",
+      "description": "MyBookie is a Curacao-licensed sportsbook with a strong reputation across European markets. Offers sports betting, casino, live casino, and poker with fast payouts and mobile-friendly platform.",
+      "features": [
+        "Popular",
+        "Fast Payouts",
+        "Mobile Friendly",
+        "Good Reputation"
+      ],
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app",
+      "payment_methods": [
+        "bank-wire",
+        "visa",
+        "mastercard",
+        "american-express",
+        "bitcoin",
+        "p2p",
+        "checks"
+      ],
+      "restricted_countries": ["PL", "BG", "HU", "RO", "GR", "AL", "PT", "CH"]
+    }
+  ]
+}

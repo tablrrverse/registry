@@ -1,0 +1,160 @@
+{
+  "schema": {
+    "custom_fields": [],
+    "custom_relationships": []
+  },
+  "operators": [
+    {
+      "name": "AvaTrade",
+      "type": "forex",
+      "slug": "avatrade",
+      "logo": "avatrade.webp",
+      "rating": 4.4,
+      "affiliate_link": "https://tablrr.app",
+      "bonus": "Up to $10,000 welcome bonus based on deposit",
+      "description": "Regulated forex broker offering innovative trading platforms and comprehensive educational resources.",
+      "features": [
+        "55+ Currency Pairs",
+        "AvaTradeGO App",
+        "Automated Trading",
+        "Trading Central",
+        "Risk-Free Demo"
+      ],
+      "terms_and_conditions": "Trading Forex comes with high risk",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "Dukascopy",
+      "type": "forex",
+      "slug": "dukascopy",
+      "logo": "dukascopy.webp",
+      "rating": 4.2,
+      "affiliate_link": "https://tablrr.app",
+      "bonus": "Progressive loyalty bonus unlocked by trading points",
+      "description": "User-friendly forex broker with intuitive platform and competitive spreads for retail traders.",
+      "features": [
+        "70+ Currency Pairs",
+        "User-Friendly Platform",
+        "Mobile Trading",
+        "Guaranteed Stops",
+        "No Commissions"
+      ],
+      "terms_and_conditions": "Trading Options comes with high risk",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "FBS",
+      "type": "forex",
+      "slug": "fbs",
+      "logo": "fbs.webp",
+      "rating": 4.3,
+      "affiliate_link": "https://tablrr.app",
+      "bonus": "30% welcome bonus up to $300",
+      "description": "Trusted forex broker with comprehensive trading services and competitive conditions.",
+      "features": [
+        "50+ Currency Pairs",
+        "Educational Resources",
+        "Free VPS",
+        "Trading Contests",
+        "Expert Analysis"
+      ],
+      "terms_and_conditions": "Trading Stocks comes with high risk",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "Forex.com",
+      "type": "forex",
+      "slug": "forex-com",
+      "logo": "forex-com.webp",
+      "rating": 4.5,
+      "affiliate_link": "https://tablrr.app",
+      "bonus": "11% cash rebate on first month trading volume",
+      "description": "Award-winning forex broker with competitive spreads, powerful trading platforms, and extensive market analysis tools.",
+      "features": [
+        "80+ Currency Pairs",
+        "Competitive Spreads",
+        "MT4 & MT5",
+        "Market Analysis",
+        "Risk Management Tools"
+      ],
+      "terms_and_conditions": "Trading Indices comes with high risk",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "IG",
+      "type": "forex",
+      "slug": "ig",
+      "logo": "ig.webp",
+      "rating": 4.7,
+      "affiliate_link": "https://tablrr.app",
+      "bonus": "Up to $3,000 in spread rebates for high-volume traders",
+      "description": "Global forex broker with cutting-edge technology, tight spreads, and award-winning trading platforms.",
+      "features": [
+        "100+ Currency Pairs",
+        "Tight Spreads",
+        "Professional Platform",
+        "Leverage Options",
+        "Market Insights"
+      ],
+      "terms_and_conditions": "Trading Forex comes with high risk",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "Interactive Brokers",
+      "type": "forex",
+      "slug": "interactive-brokers",
+      "logo": "interactive-brokers.webp",
+      "rating": 4.8,
+      "affiliate_link": "https://tablrr.app",
+      "bonus": "Earn up to $600 in tiered commission rebates",
+      "description": "Leading global forex broker with low spreads, advanced trading platforms, and access to 100+ currency pairs.",
+      "features": [
+        "100+ Currency Pairs",
+        "Low Spreads",
+        "Advanced Trading Platform",
+        "Mobile App",
+        "24/7 Support"
+      ],
+      "terms_and_conditions": "Trading Stocks comes with high risk",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "Pepperstone",
+      "type": "forex",
+      "slug": "pepperstone",
+      "logo": "pepperstone.webp",
+      "rating": 4.5,
+      "affiliate_link": "https://tablrr.app",
+      "bonus": "10% commission rebate for first 30 days",
+      "description": "Leading ECN forex broker with institutional-grade pricing and advanced trading technology.",
+      "features": [
+        "70+ Currency Pairs",
+        "ECN Pricing",
+        "MT4 & MT5",
+        "cTrader",
+        "Low Latency"
+      ],
+      "terms_and_conditions": "Trading Options comes with high risk",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "RoboForex",
+      "type": "forex",
+      "slug": "roboforex",
+      "logo": "roboforex.webp",
+      "rating": 4.6,
+      "affiliate_link": "https://tablrr.app",
+      "bonus": "Earn up to $500 cash bonus for new deposits",
+      "description": "Award-winning forex broker with advanced trading platform and extensive educational content.",
+      "features": [
+        "50+ Currency Pairs",
+        "RoboForex Platform",
+        "Free Education",
+        "Market Analysis",
+        "24/7 Support"
+      ],
+      "terms_and_conditions": "Trading Forex comes with high risk",
+      "terms_link": "https://docs.tablrr.app"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schema": {
+    "custom_fields": [],
+    "custom_relationships": []
+  },
+  "operators": [
+    {
+      "name": "NordVPN",
+      "type": "other",
+      "slug": "nordvpn",
+      "logo": "nordvpn.webp",
+      "rating": 4.8,
+      "bonus": "2 years + 3 months free",
+      "description": "The world's leading VPN with military-grade encryption, a strict no-logs policy, and lightning-fast speeds across 5,400+ servers.",
+      "features": [
+        "5,400+ Servers",
+        "Double VPN",
+        "Threat Protection",
+        "No-Logs Policy",
+        "6 Devices"
+      ],
+      "terms_and_conditions": "VPN usage may be subject to local laws and regulations.",
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "ExpressVPN",
+      "type": "other",
+      "slug": "expressvpn",
+      "logo": "expressvpn.webp",
+      "rating": 4.7,
+      "bonus": "3 months free on annual plan",
+      "description": "Premium VPN trusted by millions for blazing-fast speeds, best-in-class encryption, and 24/7 live chat support.",
+      "features": [
+        "3,000+ Servers",
+        "Split Tunneling",
+        "No-Logs Policy",
+        "24/7 Support",
+        "8 Devices"
+      ],
+      "terms_and_conditions": "VPN usage may be subject to local laws and regulations.",
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "Surfshark",
+      "type": "other",
+      "slug": "surfshark",
+      "logo": "surfshark.webp",
+      "rating": 4.6,
+      "bonus": "2 years + 2 months free",
+      "description": "Budget-friendly VPN that doesn't cut corners — unlimited simultaneous devices, strong privacy, and a clean no-logs policy.",
+      "features": [
+        "3,200+ Servers",
+        "Unlimited Devices",
+        "CleanWeb Ad Blocker",
+        "MultiHop",
+        "No-Logs Policy"
+      ],
+      "terms_and_conditions": "VPN usage may be subject to local laws and regulations.",
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "CyberGhost",
+      "type": "other",
+      "slug": "cyberghost",
+      "logo": "cyberghost.webp",
+      "rating": 4.5,
+      "bonus": "2 years + 4 months free",
+      "description": "User-friendly VPN with the largest server network, dedicated streaming and torrenting profiles, and a generous 45-day money-back guarantee.",
+      "features": [
+        "9,000+ Servers",
+        "NoSpy Servers",
+        "No-Logs Policy",
+        "7 Devices",
+        "45-Day Guarantee"
+      ],
+      "terms_and_conditions": "VPN usage may be subject to local laws and regulations.",
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "ProtonVPN",
+      "type": "other",
+      "slug": "protonvpn",
+      "logo": "protonvpn.webp",
+      "rating": 4.6,
+      "bonus": "Free plan available",
+      "description": "Privacy-first VPN from the makers of ProtonMail, fully open source with a verified no-logs policy and a genuinely usable free tier.",
+      "features": [
+        "6,800+ Servers",
+        "Open Source",
+        "Secure Core",
+        "No-Logs Policy",
+        "10 Devices"
+      ],
+      "terms_and_conditions": "VPN usage may be subject to local laws and regulations.",
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "Private Internet Access",
+      "type": "other",
+      "slug": "private-internet-access",
+      "logo": "private-internet-access.webp",
+      "rating": 4.4,
+      "bonus": "3 years + 3 months free",
+      "description": "Open-source VPN with the largest server network on the market, proven no-logs policy in court, and a built-in ad and malware blocker.",
+      "features": [
+        "35,000+ Servers",
+        "Open Source",
+        "MACE Ad Blocker",
+        "No-Logs Policy",
+        "10 Devices"
+      ],
+      "terms_and_conditions": "VPN usage may be subject to local laws and regulations.",
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "IPVanish",
+      "type": "other",
+      "slug": "ipvanish",
+      "logo": "ipvanish.webp",
+      "rating": 4.3,
+      "bonus": "Annual plan — save 77%",
+      "description": "High-performance VPN with unlimited simultaneous connections, SOCKS5 proxy support, and a user-friendly app for all major platforms.",
+      "features": [
+        "2,400+ Servers",
+        "Unlimited Devices",
+        "SOCKS5 Proxy",
+        "Split Tunneling",
+        "No-Logs Policy"
+      ],
+      "terms_and_conditions": "VPN usage may be subject to local laws and regulations.",
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app"
+    },
+    {
+      "name": "Mullvad",
+      "type": "other",
+      "slug": "mullvad",
+      "logo": "mullvad.webp",
+      "rating": 4.5,
+      "bonus": "€5/month flat — no contracts",
+      "description": "The privacy purist's VPN — no email required to sign up, no personal data collected, flat monthly pricing, and a fully audited no-logs policy.",
+      "features": [
+        "700+ Servers",
+        "Anonymous Accounts",
+        "WireGuard",
+        "No Personal Data",
+        "No-Logs Policy"
+      ],
+      "terms_and_conditions": "VPN usage may be subject to local laws and regulations.",
+      "affiliate_link": "https://tablrr.app",
+      "terms_link": "https://docs.tablrr.app"
+    }
+  ]
+}
